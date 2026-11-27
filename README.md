@@ -1,1 +1,1 @@
-# semantic-steno
+# Semantic Stenography
