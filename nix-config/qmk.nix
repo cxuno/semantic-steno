@@ -1,1 +1,7 @@
-/etc/nixos//modules/nixos/hardware/steno/qmk.nix
+{ pkgs, ... }:
+
+{
+  environment.systemPackages = [
+    pkgs.qmk
+  ];
+}
